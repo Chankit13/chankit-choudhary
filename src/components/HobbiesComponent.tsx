@@ -2,8 +2,8 @@
 import React from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation } from 'swiper/modules';
-import 'swiper/css';
-import 'swiper/css/navigation';
+// import 'swiper/css';
+// import 'swiper/css/navigation';
 
 interface Hobby {
   name: string;
@@ -17,7 +17,6 @@ const hobbies: Hobby[] = [
   { name: 'Trekking', image: '/images/trekking.jpeg' },
   { name: 'Lakes', image: '/images/lakes.jpeg' },
   { name: 'Crime Thrillers', image: '/images/detective.jpg' },
-  { name: 'Fort', image: '/images/fort.jpeg' },
   
 ]
 

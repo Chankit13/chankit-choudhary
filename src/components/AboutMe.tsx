@@ -28,7 +28,7 @@ const AboutMe: React.FC = () => {
               <div className="flex-1 bg-gray-50 dark:bg-[#1E2330] rounded-lg p-4 mb-8 mt-4">
                 <div className="space-y-3">
                   <p className="text-md text-gray-600 dark:text-gray-300 leading-relaxed">
-                    Hey there, I&apos;m Chankit Choudhary, an AI Developer based in Chandigarh, India. 
+                    Hey there, I&apos;m Chankit Choudhary. 
                     I specialize in Machine Learning, Deep Learning, NLP, and have hands-on experience building intelligent applications using modern AI frameworks and tools, including LangChain, LangGraph, LlamaIndex, Hugging Face Transformers, OpenAI APIs, Dialogflow, TensorFlow, PyTorch, FastAPI, and Vector Databases.
                     With a keen eye for detail and a passion for innovation, I build intelligent solutions that enhance user experiences and drive business success. 
                   </p>

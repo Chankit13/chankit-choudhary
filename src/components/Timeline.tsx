@@ -40,6 +40,24 @@ const educationItems: TimelineItem[] = [
 const experienceItems: TimelineItem[] = [
     {
     type: 'experience',
+    title: 'MIS Analyst',
+    organization: 'eClerx Services Limited.',
+    date: 'July 2026 - Oct 2026',
+    location: 'Chandigarh',
+    description: 'Developed and Maintained MIS reports and Dashboards using Excel, SQL, and Power BI to support daily business operations and performance tracking. Monitored key performance metrics, identified data trends and discrepancies, and actionable insights. ',
+    skills: [
+      'Excel',
+      'SQL',
+      'Performance Reporting',
+      'Database Management',
+      'Pivot Tables & Pivot Charts',
+      'VLOOKUP / XLOOKUP',
+      'Reporting & Insights',
+      'KPI Tracking & Monitoring'
+    ]
+  },
+    {
+    type: 'experience',
     title: 'Data Analyst Intern',
     organization: 'BgenT Solutions Pvt. Ltd.',
     date: 'May 2025 - July 2025',
